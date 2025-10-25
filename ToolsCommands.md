@@ -4,19 +4,19 @@ Below are the list of commands available from the Tools category. Click on one o
 
 ![Image](<lib/Tools Commands.png>)
 
-* [RAW XER Text](<RAWXERText.md>);
-* [RAW XER Tables](<RAWXERTables.md>);
-* [RAW XER Calendars](<RAWXERCalendars.md>);
-* [XER Referential Integrity](<XERReferentialIntegrityCheck.md>);
-* [Cleaning Wizard](<CleaningWizard.md>);
-* [Clean Characters](<CleanCharacters.md>);
-* [Data Mining](<DataMining.md>);
-* [Export to Excel](<ExportToExcel.md>);
-* [Quick Path](<QuickPath.md>)
-* [Editor Options](<EditorOptions.md>);
-* [Message Log](<MessageLog.md>).
-* [Report Manager](<ReportManager.md>)
-* [Options](<Options.md>)
+* [RAW XER Text](<RAWXERText>);
+* [RAW XER Tables](<RAWXERTables>);
+* [RAW XER Calendars](<RAWXERCalendars>);
+* [XER Referential Integrity](<XERReferentialIntegrityCheck>);
+* [Cleaning Wizard](<CleaningWizard>);
+* [Clean Characters](<CleanCharacters>);
+* [Data Mining](<DataMining>);
+* [Export to Excel](<ExportToExcel>);
+* [Quick Path](<QuickPath>)
+* [Editor Options](<EditorOptions>);
+* [Message Log](<MessageLog>).
+* [Report Manager](<ReportManager>)
+* [Options](<Options>)
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Benefits of a Help Authoring Tool](<https://www.helpauthoringsoftware.com/articles/what-is-a-help-authoring-tool/>)_

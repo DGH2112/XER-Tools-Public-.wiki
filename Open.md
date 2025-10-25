@@ -15,15 +15,15 @@ To open an XER, select it in the file list and press the Open button. Note: the 
 | Action | Description of Action |
 | --- | --- |
 | Open XER | This opens the XER File with the Overview displayed. |
-| Activities by WBS | This opens the XER File and then opens the [Activities by WBS](<ActivitiesByWBS.md>) view. |
-| Activities | This opens the XER File and then opens the [Activities](<Activities.md>) view. |
-| Relationships | This opens the XER File and then opens the [Relationships](<Relationships.md>) view. |
-| Integrity Report | This opens the XER File and then opens the [Schedule Integrity Report](<ScheduleIntegrityReport.md>) view. |
-| Calendars | This opens the XER File and then opens the [Calendars](<Calendars.md>) view. |
-| RAW XER Text | This opens the XER File and then opens the [RAW XER Text](<RAWXERText.md>) view. |
-| RAW XER Tables | This opens the XER File and then opens the [RAW XER Tables](<RAWXERTables.md>) view. |
-| XER Integrity Check | This opens the XER File and then opens the [XER Integrity Check](<XERReferentialIntegrityCheck.md>) view. |
-| Cleaning Wizard | This opens the XER File and then opens the [Cleaning Wizard](<CleaningWizard.md>). |
+| Activities by WBS | This opens the XER File and then opens the [Activities by WBS](<ActivitiesByWBS>) view. |
+| Activities | This opens the XER File and then opens the [Activities](<Activities>) view. |
+| Relationships | This opens the XER File and then opens the [Relationships](<Relationships>) view. |
+| Integrity Report | This opens the XER File and then opens the [Schedule Integrity Report](<ScheduleIntegrityReport>) view. |
+| Calendars | This opens the XER File and then opens the [Calendars](<Calendars>) view. |
+| RAW XER Text | This opens the XER File and then opens the [RAW XER Text](<RAWXERText>) view. |
+| RAW XER Tables | This opens the XER File and then opens the [RAW XER Tables](<RAWXERTables>) view. |
+| XER Integrity Check | This opens the XER File and then opens the [XER Integrity Check](<XERReferentialIntegrityCheck>) view. |
+| Cleaning Wizard | This opens the XER File and then opens the [Cleaning Wizard](<CleaningWizard>). |
 
 
 This command can be invoked by pressing the keyboard shortcuts *CTRL + O* or *F3*.

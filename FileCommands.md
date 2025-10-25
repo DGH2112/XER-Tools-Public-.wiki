@@ -4,14 +4,14 @@ Below are the list of commands available from the File category. Click on one of
 
 ![Image](<lib/File Commands.png>)
 
-* [Open](<Open.md>)
-* [Recent Files](<RecentFiles.md>)
-* [Save](<Save.md>)
-* [Save As](<SaveAs.md>)
-* [Close](<Close.md>)
-* [Close All](<CloseAll.md>)
-* [Customise Toolbar](<CustomiseToolbar.md>)
-* [Exit](<Exit.md>)
+* [Open](<Open>)
+* [Recent Files](<RecentFiles>)
+* [Save](<Save>)
+* [Save As](<SaveAs>)
+* [Close](<Close>)
+* [Close All](<CloseAll>)
+* [Customise Toolbar](<CustomiseToolbar>)
+* [Exit](<Exit>)
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Free EPub producer](<https://www.helpndoc.com/create-epub-ebooks>)_

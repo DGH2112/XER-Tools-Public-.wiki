@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view with a light amber hig
 
 ![Tools Mark As Check](<lib/Annotation Mark As Check.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Free Web Help generator](<https://www.helpndoc.com>)_

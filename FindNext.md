@@ -1,6 +1,6 @@
 # Find Next
 
-This command will repeat the last Find operation else if a Find operation was not previously used the [Find](<Find.md>) dialogue will be displayed to start a new search.
+This command will repeat the last Find operation else if a Find operation was not previously used the [Find](<Find>) dialogue will be displayed to start a new search.
 
 This command can be invoked with the keyboard shortcuts *CTRL + L*.
 

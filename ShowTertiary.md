@@ -1,6 +1,6 @@
 # Show Tertiary
 
-This option will display on the Gantt Chart the Tertiary baseline if this has been configured in the [Configure Project Baselines](<ConfigureProjectBaselines.md>) dialogue.
+This option will display on the Gantt Chart the Tertiary baseline if this has been configured in the [Configure Project Baselines](<ConfigureProjectBaselines>) dialogue.
 
 ![Image](<lib/Gantt Chart Show Tertiary.png>)
 

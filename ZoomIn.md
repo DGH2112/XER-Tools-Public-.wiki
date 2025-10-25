@@ -1,6 +1,6 @@
 # Zoom In
 
-This command allows you to zoom in the time scale on a Gantt chart (currently only available in the [Activities by WBS](<ActivitiesByWBS.md>) and [Path To](<PathTo.md>) view.
+This command allows you to zoom in the time scale on a Gantt chart (currently only available in the [Activities by WBS](<ActivitiesByWBS>) and [Path To](<PathTo>) view.
 
 ![View Zoom In](<lib/View Zoom In.png>)
 

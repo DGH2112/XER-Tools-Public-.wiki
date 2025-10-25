@@ -1,6 +1,6 @@
 # Update Filter
 
-This command displays the filter dialogue for the selected column of data in a view and allows the user to add, change or clear the filter criteria (please see the [Filters](<Filters.md>) topic for more details).
+This command displays the filter dialogue for the selected column of data in a view and allows the user to add, change or clear the filter criteria (please see the [Filters](<Filters>) topic for more details).
 
 ![Filters](<lib/Filters.png>)![Image](<lib/Filter Value.png>)
 

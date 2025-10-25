@@ -4,13 +4,13 @@ This command allows you to, in limited circumstances, to copy value of the top c
 
 This command is available for the Annotation Notes column in the following views:
 
-* [Activities](<Activities.md>);
-* [Activities by WBS](<ActivitiesByWBS.md>);
-* [Relationships](<Relationships.md>);
-* [Schedule Integrity Report](<ScheduleIntegrityReport.md>);
-* [Path To](<PathTo.md>).
+* [Activities](<Activities>);
+* [Activities by WBS](<ActivitiesByWBS>);
+* [Relationships](<Relationships>);
+* [Schedule Integrity Report](<ScheduleIntegrityReport>);
+* [Path To](<PathTo>).
 
-This command is also available for ALL columns in ALL tables in the [RAW XER Tables](<RAWXERTables.md>) view.
+This command is also available for ALL columns in ALL tables in the [RAW XER Tables](<RAWXERTables>) view.
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Full-featured Help generator](<https://www.helpndoc.com/feature-tour>)_

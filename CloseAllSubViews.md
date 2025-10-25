@@ -1,6 +1,6 @@
 # Close All Sub Views
 
-This command closes all sub-views leaving only the [Overview](<Overview1.md>) visible.
+This command closes all sub-views leaving only the [Overview](<Overview1>) visible.
 
 ![View Close Sub View](<lib/View Close Sub View.png>)
 

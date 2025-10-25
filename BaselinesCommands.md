@@ -10,10 +10,10 @@ Although XER Tools has a list of baseline XER files, it does not load the baseli
 
 Please see one of the following topics for more details on how to view, add, delete and configure baselines.
 
-* [Show Baseline XER Files](<ShowBaselineXERFiles.md>);
-* [Add Baseline XER File](<AddBaselineXERFile.md>);
-* [Delete Baseline XER File](<DeleteBaselineXERFile.md>);
-* [Configure Project Baselines](<ConfigureProjectBaselines.md>).
+* [Show Baseline XER Files](<ShowBaselineXERFiles>);
+* [Add Baseline XER File](<AddBaselineXERFile>);
+* [Delete Baseline XER File](<DeleteBaselineXERFile>);
+* [Configure Project Baselines](<ConfigureProjectBaselines>).
 
 ## Additional Data Fields
 

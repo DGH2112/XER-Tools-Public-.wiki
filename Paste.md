@@ -1,6 +1,6 @@
 # Paste
 
-This command pastes the information on the system clipboard into the selected control. Currently this only applies to the [RAW XER Text](<RAWXERText.md>) View.
+This command pastes the information on the system clipboard into the selected control. Currently this only applies to the [RAW XER Text](<RAWXERText>) View.
 
 This command can be invoked with the keyboard shortcuts *CTRL + V*.
 

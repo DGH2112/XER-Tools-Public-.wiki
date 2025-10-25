@@ -70,7 +70,7 @@ The checks that are currently available are as follows:
 | Diverging Hot Spots | This checks for the divergence of relationships that have a count between the Lower and Upper limits. There will probably be a few instances of these at the start of a programme when the work streams diverge from start and access date milestones. If these occur elsewhere in the programme then you need to examine them to see of you have excess redundant logic accumulated overtime that is no longer required. |
 | External Dates | This checks for the External Dates that are hidden. These are created when you import a project with external links but the external project does not exist on the target system. These will act as constraints within the programme and prevent the natural flow of logic. |
 | Out of Sequence Progress | This checks for the activities that are progressing out of sequence, i.e., where their remaining period of time is driven out by preceding logic or the As Late As Possible constraint. |
-| Misaligned Resources | This checks for the activities that have roles or resources that have dates that are not aligned with the dates of the activity. Note: There are to [Options](<Options.md#\_Schedule\_Integrity\_Report\_Options>) which affect the behaviour this check. |
+| Misaligned Resources | This checks for the activities that have roles or resources that have dates that are not aligned with the dates of the activity. Note: There are to [Options](<Options#\_Schedule\_Integrity\_Report\_Options>) which affect the behaviour this check. |
 
 
 ## Integrity Report Results
@@ -86,7 +86,7 @@ Categories:
 * Nice to Fix: These are issues which it would be good to fix for the assurance of the programme but could be left for the next cycle/gateway;
 * Notes: These are checks to note.
 
-You can filter the list by clicking on the funnel icon in the column header and defining a [Filter](<Filters.md>). You can also sort the data by clicking on the column header, first in ascending order and secondary in descending order.
+You can filter the list by clicking on the funnel icon in the column header and defining a [Filter](<Filters>). You can also sort the data by clicking on the column header, first in ascending order and secondary in descending order.
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Revolutionize Your CHM Help File Output with HelpNDoc](<https://www.helpndoc.com/feature-tour/create-chm-help-files/>)_

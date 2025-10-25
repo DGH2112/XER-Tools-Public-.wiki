@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view in a Italic font. This
 
 ![Tools Mark as Italic](<lib/Annotation Mark As Italic.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [iPhone web sites made easy](<https://www.helpndoc.com/feature-tour/iphone-website-generation>)_

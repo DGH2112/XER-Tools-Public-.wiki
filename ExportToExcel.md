@@ -49,7 +49,7 @@ These options are only available on some views.
 
 | Option | Description |
 | --- | --- |
-| Render the Gantt Chart | For those views that support outputting a Gantt Chart ([Activities by WBS](<ActivitiesByWBS.md>) and [Path To](<PathTo.md>)), this option allows you to control whether the Gantt Chart is output with the data. |
+| Render the Gantt Chart | For those views that support outputting a Gantt Chart ([Activities by WBS](<ActivitiesByWBS>) and [Path To](<PathTo>)), this option allows you to control whether the Gantt Chart is output with the data. |
 | Specify the Gantt Chart Start Date | This specifies the Start Date of the Gantt Chart. This can be an absolute date or an expression based on one of the following macros followed optionally by a plus or minus sign followed by a time value as a whole number and a time unit (h, d, m, w or y): PS - Project Finish; DD - Data Date; PF - Project Finish. |
 | Specify the Gantt Chart Finish Date | Similar to above, this specifies the Finish Date of the Gantt Chart. |
 | Specify the width of the Gantt Chart | This options specifies the width of the Chart Chart in Excel units. |

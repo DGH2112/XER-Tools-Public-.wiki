@@ -23,7 +23,7 @@ The centre area shows the calendar information for the selected year with days o
 | --- | --- |
 | G | This denotes that there is a calendar exception in the base calendar. |
 | E | This denotes that there is a calendar exception in the current calendar. |
-| Hours | The small number in the bottom right corner of the calendar cells is the length in hours of the shift. This options is off by default but can be enabled in the [Options](<Options.md>) dialogue. |
+| Hours | The small number in the bottom right corner of the calendar cells is the length in hours of the shift. This options is off by default but can be enabled in the [Options](<Options>) dialogue. |
 | Diagonal Strike | This denotes that the date is in the past from the current day of viewing. |
 
 
@@ -43,7 +43,7 @@ This panel contains details about both the calendar as a whole and the currently
 | Shifts | This will show the shift pattern for the selected date in the calendar. |
 | Work Week | This shows the shift patterns for the working week. |
 | Hours per Time Period | This shows the number of hours that have been defined for the day, week, month and year time periods for the specific calendar. These are used to calculate the time periods when you select days, weeks, months or years as your duration value. |
-| Exceptions | This is a list of all the exceptions in the calendar. Those without shift patterns are non-working time periods. This is not enabled as a default as this can slow down the rendering of the calendars when you are viewing calendars that have a lot of exceptions or many years. You can enable this in the [Options](<Options.md>) dialogue. |
+| Exceptions | This is a list of all the exceptions in the calendar. Those without shift patterns are non-working time periods. This is not enabled as a default as this can slow down the rendering of the calendars when you are viewing calendars that have a lot of exceptions or many years. You can enable this in the [Options](<Options>) dialogue. |
 
 
 

@@ -4,9 +4,9 @@ This view is very similar to the activity view in Primavera with the top half of
 
 ![Image](<lib/Table Activities by WBS.png>)
 
-The tabulated activity information can be configured using the [Columns](<Columns.md>) command which allows you to show general activities fields, activity codes and user-defined fields.
+The tabulated activity information can be configured using the [Columns](<Columns>) command which allows you to show general activities fields, activity codes and user-defined fields.
 
-You can filter the list by clicking on the funnel icon in the column header and defining a [Filter](<Filters.md>). You can also sort the data by clicking on the column header, first in ascending order and secondary in descending order.
+You can filter the list by clicking on the funnel icon in the column header and defining a [Filter](<Filters>). You can also sort the data by clicking on the column header, first in ascending order and secondary in descending order.
 
 The activity details are broken down into a number of tab similar to Primavera as follows:
 
@@ -34,21 +34,21 @@ The quantities area contains all the quantities associated with the selected act
 
 ## Relationships
 
-This tab displays both the predecessor and the successor relationships for the selected activity. You can navigate to the predecessor or successor by double clicking on the activity. You can use the [Columns](<Columns.md>) command with the grid view selected to change the fields that are visible in the grids.
+This tab displays both the predecessor and the successor relationships for the selected activity. You can navigate to the predecessor or successor by double clicking on the activity. You can use the [Columns](<Columns>) command with the grid view selected to change the fields that are visible in the grids.
 
 ![Table Activities by WBS Relationships](<lib/Table Activities By WBS Relationships.png>)
 
 ## Predecessors
 
-This tab displays the predecessor relationships for the selected activity. You can navigate to the predecessor by double clicking on the activity. You can use the [Columns](<Columns.md>) command with the grid view selected to change the fields that are visible in the grid.
+This tab displays the predecessor relationships for the selected activity. You can navigate to the predecessor by double clicking on the activity. You can use the [Columns](<Columns>) command with the grid view selected to change the fields that are visible in the grid.
 
-All relationship related sub-view now support extra fields of data that can tell you whether the relationship is driving (default highlighted in light-yellow) and the amount of relationship float. The highlighting can be configured in the [Options](<Options.md>) dialogue.
+All relationship related sub-view now support extra fields of data that can tell you whether the relationship is driving (default highlighted in light-yellow) and the amount of relationship float. The highlighting can be configured in the [Options](<Options>) dialogue.
 
 ![Table Activities by WBS Preds](<lib/Table Activities By WBS Preds.png>)
 
 ## Successors
 
-This tab displays the successor relationships for the selected activity. You can navigate to the successor by double clicking on the activity. You can use the [Columns](<Columns.md>) command with the grid view selected to change the fields that are visible in the grid.
+This tab displays the successor relationships for the selected activity. You can navigate to the successor by double clicking on the activity. You can use the [Columns](<Columns>) command with the grid view selected to change the fields that are visible in the grid.
 
 ![Table Activities by WBS Succs](<lib/Table Activities By WBS Succs.png>)
 
@@ -74,7 +74,7 @@ This tab display any notebook items that are associated with the selected activi
 
 This tab displays the roles and / or resources associated with the selected activity.
 
-This view now supports an extended list of data which can be configured with the [Column](<Columns.md>) editor.
+This view now supports an extended list of data which can be configured with the [Column](<Columns>) editor.
 
 ![Table Activities by WBS Resources](<lib/Table Activities By WBS Resources.png>)
 
@@ -82,7 +82,7 @@ This view now supports an extended list of data which can be configured with the
 
 The Gantt chart shows a bar chart of the visible activities in the table on the left hand side of the view. Baselines are now available and you can configure and show up to 3 separate baselines in the Gantt Chart area. You can select activities in the Gantt Chart and they will be selected in the table view. You can also move and zoom the time scale with the mouse in a similar manner to Primavera: clicking and dragging the top of the time scale moves it and clicking and dragging the bottom of the time scale zooms it (drag to the right zooms in and drag to the left zooms out).
 
-The colours of the activities reflect there status and float as follows (this is now configurable using the [Options](<Options.md>) dialogue):
+The colours of the activities reflect there status and float as follows (this is now configurable using the [Options](<Options>) dialogue):
 
 | Colour | Status |
 | --- | --- |

@@ -4,23 +4,23 @@ Below are the list of commands available from the View category. Click on one of
 
 ![Image](<lib/View Commands.png>)
 
-* [Overview](<Overview1.md>);
-* [Expand](<Expand.md>);
-* [Expand All](<ExpandAll.md>);
-* [Collapse](<Collapse.md>);
-* [Collapse All](<CollapseAll.md>);
-* [Collapse To](<CollapseTo.md>);
-* [Toggle Expand/Collapse](<ToggleExpandCollapse.md>);
-* [Zoom In](<ZoomIn.md>);
-* [Zoom Out](<ZoomOut.md>);
-* [Scroll Left](<ScrollLeft.md>);
-* [Scroll Right](<ScrollRight.md>);
-* [Show Details](<ShowDetails.md>);
-* [Columns](<Columns.md>);
-* [Close Sub-View](<CloseSubView.md>);
-* [Close All Sub-Views](<CloseAllSubViews.md>);
-* [Previous Sub-View](<PrevSubView.md>);
-* [Next Sub-View](<NextSubView.md>).
+* [Overview](<Overview1>);
+* [Expand](<Expand>);
+* [Expand All](<ExpandAll>);
+* [Collapse](<Collapse>);
+* [Collapse All](<CollapseAll>);
+* [Collapse To](<CollapseTo>);
+* [Toggle Expand/Collapse](<ToggleExpandCollapse>);
+* [Zoom In](<ZoomIn>);
+* [Zoom Out](<ZoomOut>);
+* [Scroll Left](<ScrollLeft>);
+* [Scroll Right](<ScrollRight>);
+* [Show Details](<ShowDetails>);
+* [Columns](<Columns>);
+* [Close Sub-View](<CloseSubView>);
+* [Close All Sub-Views](<CloseAllSubViews>);
+* [Previous Sub-View](<PrevSubView>);
+* [Next Sub-View](<NextSubView>).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Make the switch to CHM with HelpNDoc's hassle-free WinHelp HLP to CHM conversion tool](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-hlp-winhelp-help-file-to-a-chm-html-help-help-file/>)_

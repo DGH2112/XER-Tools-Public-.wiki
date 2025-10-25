@@ -26,10 +26,10 @@ Version 2.2b has the following bug fixes and enhancements:
 ## Enhancements
 
 * Ensured the Project Filters in views are sorted;
-* Added a simple extension to the [Regular Expressions](<RegularExpressions.md>) which allows you to use the "\&" sign to mimic AND to compliment the "\|" which implements an OR;
-* Implemented some additional [Options](<Options.md#\_Schedule\_Integrity\_Report\_Options>) for the Checking of Resource Dates with with respect to Activity Dates (check dates only or dates and time and within the activities date or match activity dates);
+* Added a simple extension to the [Regular Expressions](<RegularExpressions>) which allows you to use the "\&" sign to mimic AND to compliment the "\|" which implements an OR;
+* Implemented some additional [Options](<Options#\_Schedule\_Integrity\_Report\_Options>) for the Checking of Resource Dates with with respect to Activity Dates (check dates only or dates and time and within the activities date or match activity dates);
 * Added an enhancement to only show fully visible columns when exports activity data to Excel with a Gantt Chart;
-* Added a NOT operator (\!) to the [Regular Expressions](<RegularExpressions.md>).
+* Added a NOT operator (\!) to the [Regular Expressions](<RegularExpressions>).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Elevate Your CHM Help Files with HelpNDoc's Advanced Customization Options](<https://www.helpndoc.com/feature-tour/create-chm-help-files/>)_

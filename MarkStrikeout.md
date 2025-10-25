@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view in a Strikeout font. T
 
 ![Tools Mark as Strikeout](<lib/Annotation Mark As Strikeout.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Qt Help documentation made easy](<https://www.helpndoc.com/feature-tour/create-help-files-for-the-qt-help-framework>)_

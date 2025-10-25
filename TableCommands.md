@@ -4,12 +4,12 @@ Below are the list of commands available from the Table category. Click on one o
 
 ![Image](<lib/Table Commands.png>)
 
-* [Activities by WBS](<ActivitiesByWBS.md>);
-* [Activities](<Activities.md>);
-* [Relationships](<Relationships.md>);
-* [Schedule Integrity Report](<ScheduleIntegrityReport.md>).
-* [Activity Codes](<ActivityCodes.md>).
-* [Calendars](<Calendars.md>).
+* [Activities by WBS](<ActivitiesByWBS>);
+* [Activities](<Activities>);
+* [Relationships](<Relationships>);
+* [Schedule Integrity Report](<ScheduleIntegrityReport>).
+* [Activity Codes](<ActivityCodes>).
+* [Calendars](<Calendars>).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Easily create CHM Help documents](<https://www.helpndoc.com/feature-tour>)_

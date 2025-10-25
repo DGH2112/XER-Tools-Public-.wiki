@@ -20,7 +20,7 @@ The list has the following columns of data by which you can order the list:
 
 You can now also pin items in the list to ensure they do not disappear from the list over time. To pin an item, click on the grey pin in the list and it will turn green. To unpin an item click on the green pin and it will turn grey. Pinned items are grouped towards the top of the list.
 
-Additionally, the list has a context menu which allows you to perform one of the open actions described in the [File Open](<Open.md>) command.
+Additionally, the list has a context menu which allows you to perform one of the open actions described in the [File Open](<Open>) command.
 
 This command can be invoked using the keyboard shortcut *CTRL + SHIFT+ O*.
 

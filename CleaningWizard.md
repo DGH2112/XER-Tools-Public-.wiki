@@ -211,7 +211,7 @@ There are a number of tables of data you should NEVER remove from the XER as fol
 
 If you select a table for removal, any related dependent tables are also selected.
 
-Note: If you are using this option it would be wise to perform a [Referential Integrity Check](<XERReferentialIntegrityCheck.md>) before saving the file to ensure there data is still valid.
+Note: If you are using this option it would be wise to perform a [Referential Integrity Check](<XERReferentialIntegrityCheck>) before saving the file to ensure there data is still valid.
 
 ## Relationships
 

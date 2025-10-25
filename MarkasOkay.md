@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view with a light green hig
 
 ![Tools Mark As Okay](<lib/Annotation Mark As Okay.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Create help files for the Qt Help Framework](<https://www.helpndoc.com/feature-tour/create-help-files-for-the-qt-help-framework>)_

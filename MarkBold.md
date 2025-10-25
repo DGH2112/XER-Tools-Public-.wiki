@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view in a Bold font. This c
 
 ![Tools Mark as Bold](<lib/Annotation Marks As Bold.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<ExportToExcel>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Upgrade Your Documentation Process with a Help Authoring Tool](<https://www.helpndoc.com/news-and-articles/2022-09-27-why-use-a-help-authoring-tool-instead-of-microsoft-word-to-produce-high-quality-documentation/>)_

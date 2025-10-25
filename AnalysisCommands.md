@@ -4,7 +4,7 @@ Below are the list of commands available from the Analysis category. Click on on
 
 ![Image](<lib/Analysis Commands.png>)
 
-* [Path To](<PathTo.md>).
+* [Path To](<PathTo>).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Produce electronic books easily](<https://www.helpndoc.com/create-epub-ebooks>)_

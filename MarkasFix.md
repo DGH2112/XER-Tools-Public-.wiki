@@ -4,7 +4,7 @@ This command allows you to mark lines in many of the view with a light red highl
 
 ![Tools Mark As Fix](<lib/Annotation Mark As Fix.png>)
 
-This colouring will also be output to Excel if you Export the view (See [Export to Excel](<MarkasFix.md>) for more details).
+This colouring will also be output to Excel if you Export the view (See [Export to Excel](<MarkasFix>) for more details).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Free PDF documentation generator](<https://www.helpndoc.com>)_

@@ -10,11 +10,11 @@ Note: The Path To options dialogue supports Profiles so that you can setup diffe
 
 ### Activity IDs
 
-This page of the options dialogue is required for all Path To outputs. The page allows you to display a list of activity in your XER based on [Regular Expression](<RegularExpressions.md>) pattern matching. Only the checked items in the list will be displayed in the resulting Path To output.
+This page of the options dialogue is required for all Path To outputs. The page allows you to display a list of activity in your XER based on [Regular Expression](<RegularExpressions>) pattern matching. Only the checked items in the list will be displayed in the resulting Path To output.
 
 ![Image](<lib/Analysis Path To Options 1.png>)
 
-Note: the [Regular Expression](<RegularExpressions.md>) will match against both Activity ID and Activity Name.
+Note: the [Regular Expression](<RegularExpressions>) will match against both Activity ID and Activity Name.
 
 ## Target IDs
 
@@ -22,19 +22,19 @@ If this page of the options dialogue is enabled via the check box in the image b
 
 ![Image](<lib/Analysis Path To Options 2.png>)
 
-Similar to the Activity IDs page, the list of Activity IDs displayed are based on the [Regular Expression](<RegularExpressions.md>) filter provided.
+Similar to the Activity IDs page, the list of Activity IDs displayed are based on the [Regular Expression](<RegularExpressions>) filter provided.
 
 ### Path Widths
 
 Path Widths only apply to driving critical paths and will not have an effect if you are searching for paths between activities and Target IDs.
 
-This page of the options dialogue allows you to widen the search criteria for the driving paths so that you can see sub or near-critical paths. A Path Width item can be either a full or partial Activity ID including a [Regular Expression](<RegularExpressions.md>) to allow you to match multiple activities. The width of the path can be specified in any time of the standard units.
+This page of the options dialogue allows you to widen the search criteria for the driving paths so that you can see sub or near-critical paths. A Path Width item can be either a full or partial Activity ID including a [Regular Expression](<RegularExpressions>) to allow you to match multiple activities. The width of the path can be specified in any time of the standard units.
 
 ![Image](<lib/Analysis Path To Options 3.png>)
 
 Use the Add, Edit and Delete buttons to manage the list of activity IDs and their widths. Note: Only the check items will be consider when examining the driving paths.
 
-The time scale for the path widths is control but the "Hour In #####" [Options](<Options.md#\_Calendar>) and is measures on a 7 day calendar without any holidays. This is because these durations are not associated with a specific activity so need to use alternative calendar data.
+The time scale for the path widths is control but the "Hour In #####" [Options](<Options#\_Calendar>) and is measures on a 7 day calendar without any holidays. This is because these durations are not associated with a specific activity so need to use alternative calendar data.
 
 ## Results
 
@@ -57,7 +57,7 @@ The control at the top of the view allow you to select which paths you want to v
 
 ### Driving Paths
 
-The results are output to a view similar to the [Activities by WBS](<ActivitiesByWBS.md>) view where you can filter the output and change the layout of columns being shown.
+The results are output to a view similar to the [Activities by WBS](<ActivitiesByWBS>) view where you can filter the output and change the layout of columns being shown.
 
 ![Image](<lib/Analysis Path To Results.png>)
 

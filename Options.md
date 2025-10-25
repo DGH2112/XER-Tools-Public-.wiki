@@ -158,7 +158,7 @@ The current options available are categories below:
 | Export to Excel Standard Non-Working Colour | This options controls the colour of the Standard Non-Working days when exported to Excel. |
 | Export to Excel Non-Working Exception Colour | This options controls the colour of the Non-Working days when exported to Excel. |
 | Export to Excel Working Exception Colour | This options controls the colour of the Exceptions when exported to Excel. |
-| RAW Calendar Date Format | This options control the date format of the dates shown in the [RAW calendar](<RAWXERCalendars.md>) view. |
+| RAW Calendar Date Format | This options control the date format of the dates shown in the [RAW calendar](<RAWXERCalendars>) view. |
 
 
 ## Scheduling Options
@@ -170,7 +170,7 @@ The current options available are categories below:
 
 ## Relationships
 
-These options apply to the relationship sub-views of the [Activities by WBS](<ActivitiesByWBS.md>) view.
+These options apply to the relationship sub-views of the [Activities by WBS](<ActivitiesByWBS>) view.
 
 | Option | Description |
 | --- | --- |
@@ -184,28 +184,28 @@ These options apply to the relationship sub-views of the [Activities by WBS](<Ac
 
 ## Schedule Integrity Report Options
 
-These options apply to the [Schedule Integrity Report](<ScheduleIntegrityReport.md>) view.
+These options apply to the [Schedule Integrity Report](<ScheduleIntegrityReport>) view.
 
 | Option | Description |
 | --- | --- |
-| Lower Percent Threshold (as a percentage) | This options controls the lower overall threshold (as a percentage) of the overall percentage outcome of the [Schedule Integrity Report](<ScheduleIntegrityReport.md>). |
-| Upper Percent Threshold (as a percentage) | This options controls the upper overall threshold (as a percentage) of the overall percentage outcome of the [Schedule Integrity Report](<ScheduleIntegrityReport.md>). |
+| Lower Percent Threshold (as a percentage) | This options controls the lower overall threshold (as a percentage) of the overall percentage outcome of the [Schedule Integrity Report](<ScheduleIntegrityReport>). |
+| Upper Percent Threshold (as a percentage) | This options controls the upper overall threshold (as a percentage) of the overall percentage outcome of the [Schedule Integrity Report](<ScheduleIntegrityReport>). |
 | Resource Date Type | This can be one of the following 2 options: Date and Time - the default and will check both the date and time when matching resources to activities; Date ONLY - this will only check the dates of the resources and activities. |
 | Resource Date Mode | This can be one of the following 2 options: Match Activity Dates - this will check that resource dates match the activity dates; Within Activity Dates - this will check that the resource dates are within the activity dates. |
 
 
 ## Referential Integrity Check Options
 
-These options apply to the [Referential Integrity Check](<XERReferentialIntegrityCheck.md>) view.
+These options apply to the [Referential Integrity Check](<XERReferentialIntegrityCheck>) view.
 
 | Option | Description |
 | --- | --- |
-| Extended Characters to Flag as Errors during Import | This options allows you to provide a list of extended or Unicode characters that can cause issues with the import of XERws into Primavera. These characters, if found, will flag as errors in the [Referential Integrity Report](<XERReferentialIntegrityCheck.md>). |
+| Extended Characters to Flag as Errors during Import | This options allows you to provide a list of extended or Unicode characters that can cause issues with the import of XERws into Primavera. These characters, if found, will flag as errors in the [Referential Integrity Report](<XERReferentialIntegrityCheck>). |
 
 
 ## Layouts
 
-These options apply to all views that support [Layouts](<LayoutCommands.md>).
+These options apply to all views that support [Layouts](<LayoutCommands>).
 
 | Option | Description |
 | --- | --- |

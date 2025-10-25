@@ -11,7 +11,7 @@ The information provided is as follows:
 | XER File Name | The is drive, path and filename of the open XER file. This also may contain the name of the zip file that the XER file is within if opened from a zip file |
 | XER Status | This contains the version number of Primavera from which the XER was created; the name of the user who exported the file and the date on which the file was exported; |
 | Projects | The project area list the projects found in the XER file. Those shown in grey text are external project references (links to other projects) and only the activities linked to are contained in the XER; |
-| Tables | This area shows the tables of data contained in the XERF file. If the POBS table is contained in the XER it is highlighted in red to signify that you should [clean](<CleaningWizard.md>) it's data from the file before importing into another Primavera system; |
+| Tables | This area shows the tables of data contained in the XERF file. If the POBS table is contained in the XER it is highlighted in red to signify that you should [clean](<CleaningWizard>) it's data from the file before importing into another Primavera system; |
 
 
 

@@ -12,7 +12,7 @@ To configure a baseline:
 1. Next, for each project listed underneath the main XER File, drop down the list and select a project to correspond to the project in the main XER File;
 1. Repeat for multiple project and then confirm the dialogue.
 
-Once you confirm the dialogue the baseline information will be loaded and appear in the various views that show baseline information, for instance, [Activities by WBS](<ActivitiesByWBS.md>).
+Once you confirm the dialogue the baseline information will be loaded and appear in the various views that show baseline information, for instance, [Activities by WBS](<ActivitiesByWBS>).
 
 ***
 _Created with the Personal Edition of HelpNDoc: [Make your documentation accessible on any device with HelpNDoc](<https://www.helpndoc.com/feature-tour/produce-html-websites/>)_

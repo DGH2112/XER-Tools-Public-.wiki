@@ -4,10 +4,10 @@ Below are the list of commands available from the Layout category. Click on one 
 
 ![Image](<lib/Layout Commands.png>)
 
-* [New Layout](<NewLayout.md>);
-* [Open Layout](<OpenLayout.md>).
-* [Save Layout](<SaveLayout.md>).
-* [Save Layout As](<SaveLayoutAs.md>).
+* [New Layout](<NewLayout>);
+* [Open Layout](<OpenLayout>).
+* [Save Layout](<SaveLayout>).
+* [Save Layout As](<SaveLayoutAs>).
 
 If you try and close a view and the layout has changed then you will be prompted if you want to save the modified layout as below:
 

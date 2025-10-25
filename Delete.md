@@ -1,6 +1,6 @@
 # Delete
 
-This command deletes the data from the selected control. Currently this only applies to the [RAW XER Text](<RAWXERText.md>) view.
+This command deletes the data from the selected control. Currently this only applies to the [RAW XER Text](<RAWXERText>) view.
 
 This command can be invoked with the keyboard shortcuts *CTRL + DEL*.
 

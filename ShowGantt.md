@@ -1,6 +1,6 @@
 # Show Gantt
 
-This command will hide or display the Gantt chart adjacent to activity information. Currently this is only available in the [Activities by WBS](<ActivitiesByWBS.md>) and [Path To](<PathTo.md>) views.
+This command will hide or display the Gantt chart adjacent to activity information. Currently this is only available in the [Activities by WBS](<ActivitiesByWBS>) and [Path To](<PathTo>) views.
 
 ![Image](<lib/Gantt Chart Show Gantt.png>)
 

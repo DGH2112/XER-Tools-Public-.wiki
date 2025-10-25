@@ -4,7 +4,7 @@
 
 ### Text
 
-Below is an image of the text find dialogue that is supported by most of the table views for text field. Searches are conducted on the selected column of data only and not across all information, so first select the column of data you wish to search before invoking this command. Searches will match partial results by default. If you want to match the whole information in a record's column then you will need to use [Regular Expressions](<RegularExpressions.md>).
+Below is an image of the text find dialogue that is supported by most of the table views for text field. Searches are conducted on the selected column of data only and not across all information, so first select the column of data you wish to search before invoking this command. Searches will match partial results by default. If you want to match the whole information in a record's column then you will need to use [Regular Expressions](<RegularExpressions>).
 
 ![Edit Find Table Text](<lib/Edit Find.png>)
 
@@ -12,8 +12,8 @@ This dialogue has a number of options that control how searches are performed on
 
 | Option | Description |
 | --- | --- |
-| Search Type | This option controls whether the search uses Plain Text or [Regular Expressions](<RegularExpressions.md>). When plain text is selected the literal non-case-sensitive text you type is searched for in the selected column. If [Regular Expressions](<RegularExpressions.md>) are selected, then you have control over defining a matching pattern during the search. Please refer to the [Regular Expressions](<RegularExpressions.md>) topic for more information. |
-| Visibility | This option controls how information is searched for when you have applied [Filters](<Filters.md>) to a table of data. Visible Record will only search those records that are visible in the current [Filter](<Filters.md>) whereas All Records will search though all the data regardless of whether is it in the current [Filter](<Filters.md>) or not. |
+| Search Type | This option controls whether the search uses Plain Text or [Regular Expressions](<RegularExpressions>). When plain text is selected the literal non-case-sensitive text you type is searched for in the selected column. If [Regular Expressions](<RegularExpressions>) are selected, then you have control over defining a matching pattern during the search. Please refer to the [Regular Expressions](<RegularExpressions>) topic for more information. |
+| Visibility | This option controls how information is searched for when you have applied [Filters](<Filters>) to a table of data. Visible Record will only search those records that are visible in the current [Filter](<Filters>) whereas All Records will search though all the data regardless of whether is it in the current [Filter](<Filters>) or not. |
 | Scope | This option defines from which point the search is performed: Entire Scope will search from the first record onwards where as From Cursor will only search from the currently selected record. |
 | Direction | This option controls the direction in which the search is conducted. |
 
@@ -48,7 +48,7 @@ This dialogue has a number of options that control how searches are performed on
 
 | Option | Description |
 | --- | --- |
-| Options | These options control how the search is undertaken as follows: Case sensitive: This matches your search criteria on a case-sensitive basis; Whole words only: This matches text at word boundaries like whitespace or punctuation marks; Regular Expressions: This option allows you to use pattern matching to search for text. Please refer to the [Regular Expressions](<RegularExpressions.md>) topic for more details. |
+| Options | These options control how the search is undertaken as follows: Case sensitive: This matches your search criteria on a case-sensitive basis; Whole words only: This matches text at word boundaries like whitespace or punctuation marks; Regular Expressions: This option allows you to use pattern matching to search for text. Please refer to the [Regular Expressions](<RegularExpressions>) topic for more details. |
 | Direction | This option controls whether the search goes forward from the start of the text or the current cursor position or backwards from the end of the text of the current cursor position. |
 | Scope | This option determines whether the text searched for is in the whole file (Global) or in the selected text. |
 | Origin | Finally, this option determines from where the search should start. |

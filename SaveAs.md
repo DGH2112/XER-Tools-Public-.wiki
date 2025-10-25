@@ -1,6 +1,6 @@
 # Save As
 
-This command displays the save dialogue as the [Open](<Open.md>) command but slightly modified so that you can change the filename and location of the file.
+This command displays the save dialogue as the [Open](<Open>) command but slightly modified so that you can change the filename and location of the file.
 
 ![File Save As](<lib/File Save As.png>)
 
