@@ -8,7 +8,7 @@ This command is available for most of the tabulated views in the application.
 
 This dialogue allows you to configure the columns of data that are visible in the selected view.
 
-ogue contains a list of all available fields that can be added to the view and that are not already in the view in the list on the left hand side. On the right hand side the dialogue shows which columns are visible in the view by the check mark next to them and the order in which they appear. You can rearrange the position of the columns by selecting one or more columns and use the arrow buttons at the bottom of the dialogue to move them up and down.
+This dialogue contains a list of all available fields that can be added to the view and that are not already in the view in the list on the left hand side. On the right hand side the dialogue shows which columns are visible in the view by the check mark next to them and the order in which they appear. You can rearrange the position of the columns by selecting one or more columns and use the arrow buttons at the bottom of the dialogue to move them up and down.
 
 This dialogue has the following columns for configuring the selected view:
 
