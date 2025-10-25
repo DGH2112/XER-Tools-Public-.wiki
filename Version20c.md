@@ -1,0 +1,11 @@
+# Version 2.0c
+
+Version 2.0c has the following bug fixes and improvements:
+
+## Bugs
+
+* Fixes an issue with running XER Tools on a monitor with a high DPI.
+
+## 
+***
+_Created with the Personal Edition of HelpNDoc: [Eliminate the Struggles of Documentation with a Help Authoring Tool](<https://www.helpndoc.com/news-and-articles/2022-09-27-why-use-a-help-authoring-tool-instead-of-microsoft-word-to-produce-high-quality-documentation/>)_
